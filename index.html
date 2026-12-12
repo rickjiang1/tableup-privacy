@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>TableUp 隐私政策 / Privacy Policy</title>
+<style>body{margin:0;background:#faf5ed;color:#302a24;font:17px/1.75 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:28px 22px 64px}h1,h2{line-height:1.3}h1{font-size:29px}h2{font-size:21px;margin-top:32px}a{color:#965116}section+section{border-top:1px solid #d6c7b6;margin-top:44px;padding-top:28px}</style></head>
+<body><main><h1>TableUp 隐私政策 / Privacy Policy</h1><nav aria-label="Language"><a href="#zh">中文</a> · <a href="#en">English</a></nav>
+<section id="zh" lang="zh-Hans"><h2>隐私政策</h2>
+<p>TableUp 由 Jintao Jiang 以个人名义运营。本政策适用于美国的 TableUp 应用及配套服务，生效日期为 TableUp 在美国正式上线之日。如有隐私问题，请联系 rickjiang1@gmail.com。</p>
+<h2>我们处理的信息与用途</h2>
+<p>你可以手动录入食材，也可以选择使用 AI 识别。加入家庭后，共享内容会按家庭权限向其他成员显示。以下说明各项功能处理哪些信息，以及你可以如何管理这些信息。</p>
+<ul>
+<li><strong>账号与登录。</strong>游客也会获得账号标识。App 会为本次安装生成一个随机标识，并在部分登录或会话请求中将它发送给 TableUp 后台。使用第三方登录时，我们通过 Supabase Auth 验证身份，并接收你授权提供的昵称、邮箱或头像，用于登录、恢复访问和识别家庭成员。设备钥匙串保存登录凭据，服务端保存相应的账号与会话记录。</li>
+<li><strong>库存与菜谱。</strong>食材名称、数量、日期、菜谱步骤、配料、笔记和媒体，用于库存管理和做饭。本地个人内容保存在设备。你使用云端或家庭功能时，相关内容发送到 TableUp 后端及 Supabase 数据库，上传的菜谱照片和视频存入 Supabase Storage。其他家庭成员可按家庭权限看到共享内容。</li>
+<li><strong>在线搜索。</strong>在线查找食材或菜谱时，App 会把搜索词发送给 TableUp 后台，以便返回匹配结果。</li>
+<li><strong>未匹配的食材。</strong>如果后台无法将食材匹配到食材库，我们可能会保存食材原文、规范化名称、来源、出现次数及首次和最近出现的时间，供审核和改进食材库使用。这条记录不含账号标识，删除账号后仍可能保留。</li>
+<li><strong>家庭与偏好。</strong>成员关系、角色、邀请码、共享贡献、偏好及家庭是否有宝宝的标记，用于家庭协作和调整推荐。这不同于读取手机通讯录，也不表示我们读取健康数据库。</li>
+<li><strong>推荐、购物和烹饪。</strong>选择、评分、菜谱事件、购物清单、来源关联、完成与库存扣减记录，用于提供建议、共享清单和保持库存一致。这些记录可能与账号或家庭关联。</li>
+<li><strong>会员与使用次数。</strong>订阅和交易引用、权益有效期及功能使用次数，用于验证权限与限额。TableUp 不接收你的银行卡号或银行账户信息。Apple 的付款和订阅记录由 Apple 按其规则处理。</li>
+<li><strong>运行与安全信息。</strong>请求路径、状态、处理耗时、照片张数或数据大小、文字长度、错误和上游请求标识，以及用于防滥用的账号或网络地址信息。它们用于排错、性能和安全保护。专用识别耗时日志不包含照片或完整文字正文，但我们不承诺所有错误日志或平台访问日志都没有个人信息。</li>
+</ul>
+<h2>照片识别需要你的同意</h2>
+<p>相机和相册共用一项 AI 照片授权。你同意并提交后，App 会尝试按需缩小并压缩所选照片，再通过 TableUp 后台发送给 OpenAI 识别食材。如果处理失败，App 可能会发送所选照片的原始数据。你可以检查识别结果，确认后才将食材保存到所选位置。TableUp 不为这次识别另建照片档案。你主动上传到菜谱的照片或视频会单独保存。OpenAI 的保留规则见下文。</p>
+<h2>语音和文字分别处理</h2>
+<p>Apple Speech 把声音转换成文字，可能将音频发送到 Apple 服务器，受系统麦克风和语音识别权限约束。本 App 没有要求只在设备内识别。你可以检查或编辑文字。只有你主动提交且已有独立的文字授权时，才会通过 TableUp 后端交给 OpenAI 整理食材。该 AI 提取路径不向 TableUp 或 OpenAI 上传音频，也没有建立录音档案。你始终可以选择手动录入。</p>
+<h2>处理方与保存时间</h2>
+<p><strong>TableUp 和 Supabase。</strong>我们使用 Supabase 在美国弗吉尼亚州提供账号认证、数据库和文件存储服务。我们保存账号、云端内容和相关记录，以便你持续使用这些功能。你可以修改或删除相应内容，也可以按下文说明删除账号。登录过期或刷新推荐缓存不会删除这些记录。</p>
+<p><strong>备份和日志。</strong>Supabase 的每日数据库备份保留 7 天，其中包括媒体文件的相关记录，但不包含媒体文件本身。当前套餐的 API 和数据库日志保留 7 天。Render 在美国弗吉尼亚州托管 TableUp 后台，其平台日志按当前套餐保留 7 天。删除账号不会立即清除已生成的备份和独立日志。</p>
+<p><strong>外部媒体。</strong>如果你加载其他网站托管的图片或视频，该网站会收到连接和请求信息，并按其规则保存。TableUp 无法删除该网站独立保存的原件。</p>
+<p><strong>OpenAI。</strong>识别食材时，除所选照片或提交的文字外，TableUp 也会发送语言选择和识别指令。OpenAI 默认不将 API 数据用于模型训练，除非 API 客户主动选择共享。按所用 Responses API 的默认设置，识别响应至少保留 30 天。防滥用日志可能包含输入和输出，通常最多保留 30 天，法律或安全要求可能延长保留时间。相关信息可能在你所在地区以外处理。</p>
+<p><strong>Apple 和 Google。</strong>如果你选择可用的 Apple 或 Google 登录方式，相应服务商会处理登录信息。Apple 还处理可选的语音识别和 Apple 订阅。这些服务适用各自的安全和保存规则。授予系统权限不会自动授予 AI 分享权限。</p>
+<h2>可选的首次设置与撤回 AI 授权</h2>
+<p>登录后，包括免费用户在内的所有用户，都可以在本设备为当前账号提前选择照片和文字授权。未授权的选项默认关闭。“保存并继续”记录你的选择，“暂不设置”保留已有授权并结束此次设置。仅保存选择不会上传内容、申请系统权限、开通会员或收费。免费方案不支持 AI 照片或语音录入，仍须拥有有效付费使用权限并主动使用相应功能。首次设置完成与授权分开保存。跳过、撤回、重新登录或升级会员不会反复弹出。用途版本改变或缺少授权时，会再次要求明确选择。手动录入始终可用。</p>
+<p>照片和文字授权分别保存在本设备，按账号、后端环境及用途版本隔离，不会给其他账号授权。在设置中可以查看或撤回。撤回某项授权后，本设备上的 App 会停止该账号在这项授权下的新上传和重试，并丢弃撤回后返回的相关结果。后台仍可能继续处理已收到的请求，或在出错时重试。撤回无法收回已发送的数据，也不会自动删除已保存的食材或菜谱。系统照片、相机、麦克风和语音权限可在 iOS 设置中管理。阅读这份说明不会替你同意或开始识别。</p>
+<h2>删除账号会发生什么</h2>
+<ol>
+<li><strong>范围。</strong>个人账号删除自己的个人数据和名下的个人空间。普通家庭成员删除自己的贡献及成员关系，保留家庭和其他成员的内容。家庭创建者删除账号会解散其拥有的整个共享家庭，并清除所有成员在该家庭的共享贡献。其他成员的账号及个人内容保留，家庭所有权不会转交。</li>
+<li><strong>确认与本机。</strong>在“设置”中选择“删除账号”，先查看具体影响并作最终确认。受理前取消会保留数据。后端确认受理后，立即结束相关访问，并开始不可逆清除本设备该账号的本地库存、菜谱、图片和授权。没有恢复期，受理后不能取消，重新注册也不会恢复原内容。</li>
+<li><strong>处理与失败。</strong>服务端数据、媒体、外部身份及 Apple 授权的清理可能分阶段完成。网络错误不是删除成功。页面区分已受理、处理中、需要操作及完成，并保留继续处理或重试指引，重新打开 App 后仍可继续。失败步骤会重试。部分 Apple 授权操作可能需要你再次验证身份。未完成时不会显示为全部删除完成，也没有承诺固定完成时间。</li>
+<li><strong>少量必要状态。</strong>为了防止重复处理并让你查询结果，我们只保留必要的处理状态。删除完成后，处理回执默认保留 7 天，到期后清理。该期限不适用于尚未完成的删除请求。仍支撑其他成员有效付费期的订阅关联，可能保留到该权益不再需要。这不延长权益，也不让已删除的家庭恢复访问。</li>
+<li><strong>其他设备和副本。</strong>其他设备在下次在线运行、确认该账号在对应服务上已删除或不存在后，才清理同一账号的本地数据。离线、超时和普通登录过期不会触发误删。离线设备、独立导出、外部网址媒体及第三方备份不能保证即时擦除。恢复运行备份时必须排除已受理删除的账号及其内容。</li>
+<li><strong>订阅。</strong>删除账号、撤销 Apple 登录授权与取消 Apple 订阅是不同操作。删账号不承诺自动取消续费或退款。请另行在 Apple 订阅管理中检查。家庭解散后的个人权益仅按既有有效付费期处理，不因原购买者之后续费而自动延长。</li>
+</ol>
+<h2>隐私选择与联系方式</h2>
+<p>TableUp 不使用上述信息进行跨应用广告追踪，也不向数据经纪商提供这些信息。本页面不含外部资源、分析脚本或追踪器。</p>
+<p>如需查询、更正或删除个人信息，或对家庭共享内容有疑问，请发送邮件至 rickjiang1@gmail.com，说明你的请求。为保护账号安全，我们可能需要核实你的身份。请勿发送密码、验证码或登录凭据。</p></section>
+<section id="en" lang="en"><h2>Privacy Policy</h2>
+<p>Jintao Jiang operates TableUp as an individual. This policy covers the TableUp app and related services in the United States and takes effect on the day TableUp officially launches in the United States. For privacy questions, contact rickjiang1@gmail.com.</p>
+<h2>Information and purposes</h2>
+<p>You can enter ingredients manually or choose AI recognition. If you join a household, other members can see shared content according to their permissions. This policy explains which information each feature uses and how you can manage it.</p>
+<ul>
+<li><strong>Account and sign-in.</strong> Even guest accounts receive an account identifier. The app generates a random identifier for this installation and sends it to TableUp with some sign-in or session requests. When you sign in through another provider, we use Supabase Auth to verify your identity and receive the name, email address or profile photo you authorize the provider to share. We use this information to sign you in, restore access and identify household members. Your device stores sign-in credentials in Keychain. Our servers keep associated account and session records.</li>
+<li><strong>Inventory and recipes.</strong> Ingredient names, quantities, dates, recipe steps, ingredients, notes and media. Personal local content is stored on the device. Cloud or household features send corresponding content to TableUp's backend and Supabase database. Uploaded recipe photos/videos use Supabase Storage. Other household members can access shared content according to household permissions.</li>
+<li><strong>Online searches.</strong> When you look up ingredients or recipes online, the app sends your search terms to TableUp to return matching results.</li>
+<li><strong>Unmatched ingredients.</strong> If we cannot match an ingredient to our catalog, we may keep the original ingredient text, its normalized name, its source, how often it appeared and when it first and last appeared. We use these records to review and improve the catalog. These records do not include your account ID and may remain after you delete your account.</li>
+<li><strong>Household and preferences.</strong> Membership, roles, invite codes, shared contributions, preferences and a household baby-profile indicator support collaboration and tailored recommendations. This does not read your phone's address book or a health database.</li>
+<li><strong>Recommendations, shopping and cooking.</strong> Selections, ratings, recipe events, lists, source links, completion and inventory-deduction records support suggestions, shared shopping and consistent inventory. These records may be associated with your account or household.</li>
+<li><strong>Membership and usage.</strong> Subscription/transaction references, benefit periods and feature usage counts support access and quota checks. TableUp does not receive card or bank-account details. Apple handles its payment and subscription records under its own rules.</li>
+<li><strong>Operations and security.</strong> Request paths, statuses, processing times, photo counts or byte sizes, text lengths, errors and upstream request identifiers, plus account or network-address information used for abuse prevention. Dedicated extraction timing events omit photos and full transcript bodies. This is not a promise that every error or infrastructure access log is free of personal information.</li>
+</ul>
+<h2>Photo recognition needs your permission</h2>
+<p>One AI permission covers photos from both the camera and the photo library. Once you consent and submit your selection, the app tries to resize the photos as needed and compress them before sending them through our servers to OpenAI to identify ingredients. If processing fails, the app may send the original photo data. You can review the results before confirming which ingredients to save and where. TableUp does not create a separate photo archive for recognition. We store photos and videos you upload to recipes separately. See below for OpenAI’s retention practices.</p>
+<h2>Speech and text are separate</h2>
+<p>Apple Speech converts audio to text and may send audio to Apple's servers, subject to microphone and speech-recognition permissions. The app does not require on-device-only recognition. You can review or edit the transcript. Only your explicit submission with separate text permission sends it through TableUp's backend to OpenAI for ingredient extraction. That AI route does not upload audio to TableUp or OpenAI or create a recording archive. Manual entry remains available.</p>
+<h2>Processors and retention</h2>
+<p><strong>TableUp and Supabase.</strong> We use Supabase in Virginia, United States, for authentication, database services and file storage. We keep your account, cloud content and related records to provide these features. You can edit or delete the relevant content or delete your account as described below. Signing in again after a session expires or refreshing cached recommendations does not erase those records.</p>
+<p><strong>Backups and logs.</strong> Supabase keeps daily database backups for 7 days. These backups include media records but exclude the media files themselves. The current plan retains API and database logs for 7 days. Render hosts our backend in Virginia, United States, and retains platform logs for 7 days under our current plan. Deleting an account does not immediately erase existing backups or separate logs.</p>
+<p><strong>External media.</strong> When you load a photo or video hosted by another website, that site receives connection and request information and applies its own retention rules. TableUp cannot delete originals stored independently by that site.</p>
+<p><strong>OpenAI.</strong> For ingredient recognition, TableUp sends your language selection and recognition instructions along with the selected photos or submitted text. By default, OpenAI does not use API data to train models unless the API customer opts in to sharing. The Responses API retains responses for at least 30 days by default. Abuse monitoring logs may include inputs and outputs and are generally kept for up to 30 days. Legal or safety requirements may extend this period. Processing may take place outside your region.</p>
+<p><strong>Apple and Google.</strong> If you sign in with Apple or Google where available, the provider processes sign-in information. Apple also handles optional speech recognition and Apple subscriptions. Each service applies its own security and retention practices. System permissions do not grant permission to share data with AI services.</p>
+<h2>Optional initial setup and withdrawing AI permission</h2>
+<p>After sign-in, every tier, including Free, may choose photo and text permission in advance for this account on this device. Ungranted choices start off. Save and continue records your choices. Not now preserves existing permissions and completes setup. Saving these choices alone does not upload content, request system access, start a subscription or incur a charge. AI photo and voice entry require paid access and start only when you use them. Setup completion is separate from permission, so skipping, withdrawing, signing in again or upgrading does not repeat it. A changed purpose version or missing permission requires an explicit choice again. Manual entry remains available.</p>
+<p>Photo and text choices are stored separately on this device, isolated by account, backend environment and purpose version. They do not authorize another account. Settings lets you inspect or withdraw them. When you withdraw a permission, the app on this device stops new uploads and retries covered by that permission for this account and discards related results that arrive later. Our servers may still process requests they already received or retry them after an error. Withdrawal cannot recall data already sent and does not automatically delete saved ingredients or recipes. Manage system photo, camera, microphone and speech permissions in iOS Settings. Reading this notice does not agree on your behalf or begin recognition.</p>
+<h2>What account deletion does</h2>
+<ol>
+<li><strong>Scope.</strong> Deleting your account removes your personal data and personal spaces. An ordinary household member removes their own contributions and membership, preserving the family and other members' content. Deleting a household creator’s account dissolves each shared household they own and removes all members' shared contributions there. Other members retain their accounts and personal content. Ownership is not transferred.</li>
+<li><strong>Confirmation and this device.</strong> Choose Delete Account in Settings, review the impact and explicitly confirm. Cancelling before acceptance preserves data. Once the backend confirms acceptance, affected access ends immediately and irreversible cleanup of this account's local inventory, recipes, images and permissions begins. There is no recovery period or cancellation after acceptance. Registering again does not restore the old content.</li>
+<li><strong>Processing and failures.</strong> Server data, media, external identity and Apple authorization cleanup can complete in stages. A network error is not success. The app distinguishes accepted, processing, action-required and completed states and preserves continuation/retry guidance across restarts. Failed steps retry. Some Apple authorization steps may need fresh identity verification. Incomplete work is not reported as fully completed, and no fixed completion time is promised.</li>
+<li><strong>Necessary remaining state.</strong> We keep minimal status information to prevent duplicate work and let you check progress. By default, we keep the deletion receipt for 7 days after completion and clear it after it expires. This period does not apply to pending requests. Subscription links still supporting another member's existing finite paid benefit may remain until no longer required. This does not extend benefits or restore access to the deleted household.</li>
+<li><strong>Other devices and copies.</strong> Other devices clear that account's local data when they next run online and confirm its deletion/absence on the corresponding backend. Offline errors, timeouts and ordinary token expiry do not authorize a wipe. Offline devices, independent exports, externally hosted media and third-party backups cannot be promised immediate erasure. Restoring an operational backup must exclude accepted deleted accounts and their content.</li>
+<li><strong>Subscriptions.</strong> Deleting an account, revoking Apple sign-in authorization and cancelling an Apple subscription are separate. Deletion does not promise automatic renewal cancellation or a refund. Check Apple subscription management separately. Personal benefits surviving household dissolution follow only the existing valid paid period and do not automatically extend with the former purchaser's later renewal.</li>
+</ol>
+<h2>Privacy choices and contact</h2>
+<p>TableUp does not use the information described here for cross-app advertising tracking or share it with data brokers. This page contains no external resources, analytics scripts or trackers.</p>
+<p>To request access to, correction of or deletion of your personal information, or to ask about shared household content, email rickjiang1@gmail.com and describe your request. We may need to verify your identity to protect your account. Please do not send passwords, verification codes or sign-in credentials.</p></section>
+</main></body></html>
